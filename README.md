@@ -116,3 +116,5 @@ git push -u <message> main
 ```
 
 Now, click on `Pull Request` button, you'll have the option to **create a pull request**. i.e., `<your forked repo> -> <original repo>`, That's it you're done! 
+
+- [Khairil](https://github.com/kaizeenn)
